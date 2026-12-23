@@ -1,3 +1,5 @@
+Block 62527: Wed Dec 23 04:15:09 UTC 2026 [zip](https://files.01coin.io/testnet/2026-12-23/bootstrap.dat.zip) (10M) [gz](https://files.01coin.io/testnet/2026-12-23/bootstrap.dat.tar.gz) (10M) [SHA256](https://files.01coin.io/testnet/2026-12-23/sha256.txt) [MD5](https://files.01coin.io/testnet/2026-12-23/md5.txt)
+
 Block 62483: Tue Dec 22 04:14:42 UTC 2026 [zip](https://files.01coin.io/testnet/2026-12-22/bootstrap.dat.zip) (10M) [gz](https://files.01coin.io/testnet/2026-12-22/bootstrap.dat.tar.gz) (10M) [SHA256](https://files.01coin.io/testnet/2026-12-22/sha256.txt) [MD5](https://files.01coin.io/testnet/2026-12-22/md5.txt)
 
 Block 62453: Mon Dec 21 04:14:25 UTC 2026 [zip](https://files.01coin.io/testnet/2026-12-21/bootstrap.dat.zip) (10M) [gz](https://files.01coin.io/testnet/2026-12-21/bootstrap.dat.tar.gz) (10M) [SHA256](https://files.01coin.io/testnet/2026-12-21/sha256.txt) [MD5](https://files.01coin.io/testnet/2026-12-21/md5.txt)
@@ -7,5 +9,3 @@ Block 62414: Sun Dec 20 04:14:35 UTC 2026 [zip](https://files.01coin.io/testnet/
 Block 62366: Sat Dec 19 04:15:27 UTC 2026 [zip](https://files.01coin.io/testnet/2026-12-19/bootstrap.dat.zip) (9.9M) [gz](https://files.01coin.io/testnet/2026-12-19/bootstrap.dat.tar.gz) (9.9M) [SHA256](https://files.01coin.io/testnet/2026-12-19/sha256.txt) [MD5](https://files.01coin.io/testnet/2026-12-19/md5.txt)
 
 Block 62321: Fri Dec 18 04:14:52 UTC 2026 [zip](https://files.01coin.io/testnet/2026-12-18/bootstrap.dat.zip) (9.9M) [gz](https://files.01coin.io/testnet/2026-12-18/bootstrap.dat.tar.gz) (9.9M) [SHA256](https://files.01coin.io/testnet/2026-12-18/sha256.txt) [MD5](https://files.01coin.io/testnet/2026-12-18/md5.txt)
-
-Block 62269: Thu Dec 17 04:14:34 UTC 2026 [zip](https://files.01coin.io/testnet/2026-12-17/bootstrap.dat.zip) (9.9M) [gz](https://files.01coin.io/testnet/2026-12-17/bootstrap.dat.tar.gz) (9.9M) [SHA256](https://files.01coin.io/testnet/2026-12-17/sha256.txt) [MD5](https://files.01coin.io/testnet/2026-12-17/md5.txt)
